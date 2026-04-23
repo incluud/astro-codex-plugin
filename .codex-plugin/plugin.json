@@ -1,0 +1,43 @@
+{
+  "name": "astro-codex-plugin",
+  "version": "0.1.0",
+  "description": "Codex plugin for Astro with docs lookup, workflow skills, and project best practices.",
+  "author": {
+    "name": "Incluud",
+    "email": "hello@incluud.dev",
+    "url": "https://incluud.dev/"
+  },
+  "homepage": "https://incluud.dev/",
+  "license": "MIT",
+  "keywords": [
+    "astro",
+    "codex",
+    "plugin",
+    "mcp",
+    "skills",
+    "accessibility"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Astro",
+    "shortDescription": "Astro docs, workflows, and scaffolding for Codex",
+    "longDescription": "Use Astro-specific skills in Codex to look up official docs, scaffold components, guide migrations, and apply maintainable, accessible Astro best practices.",
+    "developerName": "Incluud",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://incluud.dev/",
+    "defaultPrompt": [
+      "Look up the Astro docs for content collections and summarize the setup steps",
+      "Create an accessible Astro component with typed props and sensible defaults",
+      "Add an Astro integration and explain any required follow-up configuration"
+    ],
+    "brandColor": "#F041FF",
+    "composerIcon": "./assets/app-icon.png",
+    "logo": "./assets/logo.png",
+    "screenshots": []
+  }
+}
